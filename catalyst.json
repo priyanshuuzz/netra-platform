@@ -1,0 +1,10 @@
+{
+  "functions": {
+    "targets": [
+      "gemini-analyze",
+      "gemini-chat"
+    ],
+    "ignore": [],
+    "source": "functions"
+  }
+}

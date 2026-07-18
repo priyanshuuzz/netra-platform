@@ -47,7 +47,7 @@ export default function AICaseAssistant({ language, onImportDossiers }: AICaseAs
     setAnalysisResult(null);
 
     try {
-      const response = await fetch('/api/gemini/analyze', {
+      const response = await fetch('https://netra-platform-60078507945.development.catalystserverless.in/server/gemini-analyze/', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ report: reportText, language }),
@@ -98,7 +98,7 @@ export default function AICaseAssistant({ language, onImportDossiers }: AICaseAs
         content: m.content,
       }));
 
-      const response = await fetch('/api/gemini/chat', {
+      const response = await fetch('https://netra-platform-60078507945.development.catalystserverless.in/server/gemini-chat/', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ messages: chatHistoryForBackend, language }),
