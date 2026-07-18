@@ -1,0 +1,6 @@
+{
+  "name": "NETRA Platform",
+  "description": "Bilingual forensic intelligence and command platform with advanced network graphs, financial trail analysis, AI case assistance, and investigative tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

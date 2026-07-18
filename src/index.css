@@ -1,0 +1,207 @@
+@import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
+
+/* Leaflet dark theme overrides */
+.leaflet-container {
+  background: #060d20 !important;
+  font-family: "Inter", sans-serif;
+}
+.leaflet-bar {
+  border: 1px solid rgba(144, 143, 157, 0.2) !important;
+  box-shadow: none !important;
+}
+.leaflet-bar a {
+  background-color: #0b1326 !important;
+  color: #bdc2ff !important;
+  border-bottom: 1px solid rgba(144, 143, 157, 0.2) !important;
+}
+.leaflet-bar a:hover {
+  background-color: #171f33 !important;
+  color: #ffffff !important;
+}
+.leaflet-popup-content-wrapper {
+  background: #0f172a !important;
+  color: #dbe2fd !important;
+  border: 1px solid rgba(144, 143, 157, 0.3) !important;
+  border-radius: 12px !important;
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.5) !important;
+  padding: 0px !important;
+}
+.leaflet-popup-content {
+  margin: 12px !important;
+  line-height: 1.4 !important;
+}
+.leaflet-popup-tip {
+  background: #0f172a !important;
+  border: 1px solid rgba(144, 143, 157, 0.3) !important;
+}
+
+/* Custom Heatmap Glowing SVG Classes */
+.heatmap-glow-heinous {
+  filter: blur(28px);
+  fill: #ef4444 !important;
+  fill-opacity: 0.35 !important;
+  stroke: none !important;
+}
+.heatmap-glow-heinous-inner {
+  filter: blur(10px);
+  fill: #f87171 !important;
+  fill-opacity: 0.55 !important;
+  stroke: none !important;
+}
+.heatmap-glow-nonheinous {
+  filter: blur(20px);
+  fill: #06b6d4 !important;
+  fill-opacity: 0.3 !important;
+  stroke: none !important;
+}
+.heatmap-glow-nonheinous-inner {
+  filter: blur(8px);
+  fill: #22d3ee !important;
+  fill-opacity: 0.45 !important;
+  stroke: none !important;
+}
+
+/* Custom Forecast Hotspots Styling */
+.forecast-zone-outer {
+  stroke: #f59e0b !important;
+  stroke-width: 2px !important;
+  stroke-dasharray: 6, 6 !important;
+  fill: #ef4444 !important;
+  fill-opacity: 0.1 !important;
+}
+.forecast-zone-inner {
+  stroke: none !important;
+  fill: #f59e0b !important;
+  fill-opacity: 0.35 !important;
+}
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-background: #0b1326;
+  --color-on-background: #dbe2fd;
+  --color-surface: #0b1326;
+  --color-surface-dim: #0b1326;
+  --color-surface-bright: #31394d;
+  --color-surface-container-lowest: #060d20;
+  --color-surface-container-low: #131b2e;
+  --color-surface-container: #171f33;
+  --color-surface-container-high: #222a3e;
+  --color-surface-container-highest: #2d3449;
+  --color-on-surface: #dbe2fd;
+  --color-on-surface-variant: #c6c5d4;
+  --color-inverse-surface: #dbe2fd;
+  --color-inverse-on-surface: #283044;
+  --color-outline: #908f9d;
+  --color-outline-variant: #454652;
+  --color-surface-tint: #bdc2ff;
+  --color-primary: #bdc2ff;
+  --color-on-primary: #1b247f;
+  --color-primary-container: #1a237e;
+  --color-on-primary-container: #8690ee;
+  --color-inverse-primary: #4c56af;
+  --color-secondary: #ffd799;
+  --color-on-secondary: #432c00;
+  --color-secondary-container: #feb300;
+  --color-on-secondary-container: #6a4800;
+  --color-tertiary: #3ce36a;
+  --color-on-tertiary: #003912;
+  --color-tertiary-container: #003912;
+  --color-on-tertiary-container: #00b048;
+  --color-error: #ffb4ab;
+  --color-on-error: #690005;
+  --color-error-container: #93000a;
+  --color-on-error-container: #ffdad6;
+  --color-primary-fixed: #e0e0ff;
+  --color-primary-fixed-dim: #bdc2ff;
+  --color-on-primary-fixed: #000767;
+  --color-on-primary-fixed-variant: #343d96;
+  --color-secondary-fixed: #ffdeac;
+  --color-secondary-fixed-dim: #ffba38;
+  --color-on-secondary-fixed: #281900;
+  --color-on-secondary-fixed-variant: #604100;
+  --color-tertiary-fixed: #69ff87;
+  --color-tertiary-fixed-dim: #3ce36a;
+  --color-on-tertiary-fixed: #002108;
+  --color-on-tertiary-fixed-variant: #00531e;
+  --color-surface-variant: #2d3449;
+  --color-confidence-high: #22C55E;
+  --color-confidence-medium: #F59E0B;
+  --color-confidence-low: #EF4444;
+  --color-case-restricted: #A855F7;
+  --color-node-person: #60A5FA;
+  --color-node-vehicle: #F472B6;
+  --color-node-phone: #34D399;
+}
+
+/* Custom Scrollbar for dense analytical areas */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background-color: rgba(69, 70, 82, 0.5);
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background-color: rgba(144, 143, 157, 0.8);
+}
+
+.map-watermark {
+  background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuBhiGzX-_4e4vBx-06oEcxW0vS8lBfzvkQSU52dlZ6WKUixGqMW7WqY6UZ5dir3DIKNrerm7vzM8YGVUAHKkFRBbcpt5nCkUO0mg5c9WhZw1QUaSntdx509VE3xfPDN1MqlRP6KoV4oicZuVKaV5Vy0vH0Gyo99jULJEEP2hcvNygARwCH9FqDIpWPnZhTnGbjYsA2nQHp-Sspz5KNSA_39QKz4lqG2fdTWIpVYYTo_w-cn6cFNrpjmti29sbevMOUd2mgrPWob6xA);
+  background-size: cover;
+  background-position: center;
+  opacity: 0.03;
+  pointer-events: none;
+}
+
+.pulse-red {
+  animation: pulse-red-anim 2s infinite;
+}
+
+@keyframes pulse-red-anim {
+  0% { box-shadow: 0 0 0 0 rgba(211, 47, 47, 0.4); }
+  70% { box-shadow: 0 0 0 10px rgba(211, 47, 47, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(211, 47, 47, 0); }
+}
+
+.pulse-amber {
+  animation: pulse-amber-anim 2s infinite;
+}
+
+@keyframes pulse-amber-anim {
+  0% { box-shadow: 0 0 0 0 rgba(255, 179, 0, 0.4); }
+  70% { box-shadow: 0 0 0 10px rgba(255, 179, 0, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(255, 179, 0, 0); }
+}
+
+.pulse-ring {
+  animation: pulse-ring-anim 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+@keyframes pulse-ring-anim {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: .5; transform: scale(1.1); }
+}
+
+.audio-bar {
+  animation: equalize 1s infinite alternate ease-in-out;
+}
+
+@keyframes equalize {
+  0% { height: 10px; }
+  100% { height: 40px; }
+}
+
+.grid-bg {
+  background-image: 
+    linear-gradient(to right, rgba(189, 194, 255, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(189, 194, 255, 0.05) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
