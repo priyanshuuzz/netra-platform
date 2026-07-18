@@ -16,24 +16,64 @@ function getGeminiClient() {
   });
 }
 
+// Helper to set CORS headers on all responses
+// NOTE: Using wildcard (*) for hackathon demo speed. In production, restrict to actual frontend domain.
+function setCorsHeaders(res) {
+  res.setHeader('Access-Control-Allow-Origin', '*');
+  res.setHeader('Access-Control-Allow-Methods', 'POST, OPTIONS');
+  res.setHeader('Access-Control-Allow-Headers', 'Content-Type');
+}
+
 module.exports = async (req, res) => {
+  // Handle OPTIONS preflight request
+  if (req.method === 'OPTIONS') {
+    setCorsHeaders(res);
+    res.statusCode = 200;
+    return res.end();
+  }
+
+  // Set CORS headers for all responses
+  setCorsHeaders(res);
+
   try {
-    // Parse request body (Catalyst may pass it as string or buffer)
-    let body;
-    if (typeof req.body === 'string') {
-      body = JSON.parse(req.body);
-    } else if (Buffer.isBuffer(req.body)) {
-      body = JSON.parse(req.body.toString());
+    // Read body from request stream (Catalyst Advanced I/O doesn't parse automatically)
+    let rawBody = '';
+    
+    // Check if body is already available (some runtimes populate it)
+    if (req.body) {
+      rawBody = typeof req.body === 'string' ? req.body : JSON.stringify(req.body);
     } else {
-      body = req.body || {};
+      // Read from stream
+      await new Promise((resolve, reject) => {
+        req.on('data', chunk => {
+          rawBody += chunk.toString();
+        });
+        req.on('end', resolve);
+        req.on('error', reject);
+      });
     }
+    
+    console.log('[DEBUG] Raw body received:', rawBody);
+    
+    if (!rawBody) {
+      res.statusCode = 400;
+      res.setHeader('Content-Type', 'application/json');
+      res.write(JSON.stringify({ error: 'No request body provided' }));
+      return res.end();
+    }
+
+    const body = JSON.parse(rawBody);
+    console.log('[DEBUG] Parsed body:', JSON.stringify(body));
     
     const { report, language } = body;
     
     if (!report) {
       res.statusCode = 400;
       res.setHeader('Content-Type', 'application/json');
-      res.write(JSON.stringify({ error: 'Report content is required.' }));
+      res.write(JSON.stringify({ 
+        error: 'Report content is required.',
+        receivedKeys: Object.keys(body)
+      }));
       return res.end();
     }
 
