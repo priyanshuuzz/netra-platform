@@ -1,0 +1,11 @@
+{
+	"name": "gemini-chat",
+	"version": "1.0.0",
+	"main": "index.js",
+	"author": "priyanshuojha09@gmail.com",
+	"dependencies": {
+		"@google/genai": "^2.12.0",
+		"dotenv": "^17.4.2",
+		"zcatalyst-sdk-node": "latest"
+	}
+}
