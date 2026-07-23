@@ -1,0 +1,15 @@
+UnitID,UnitName,TypeID,ParentUnit,StateID,DistrictID,Active
+3001,Koramangala PS,1,,10,4401,true
+3002,Indiranagar PS,1,,10,4401,true
+3003,Vidyaranyapuram PS,1,,10,4403,true
+3004,Belagavi Town PS,1,,10,4404,true
+3005,Mangaluru East PS,1,,10,4405,true
+3006,Hubballi Town PS,1,,10,4406,true
+3007,Shivamogga Town PS,1,,10,4407,true
+3008,Cyber Crime PS,4,,10,4401,true
+3009,Whitefield PS,1,,10,4401,true
+3010,Devaraja PS,1,,10,4403,true
+3011,Majestic PS,1,,10,4401,true
+3012,Hebbal PS,1,,10,4401,true
+3013,Udupi Town PS,1,,10,4408,true
+3014,Ramanagara PS,1,,10,4402,true

@@ -1,0 +1,7 @@
+RankID,RankName,Hierarchy,Active
+1,DGP,1,true
+2,SP,2,true
+3,DSP,3,true
+4,Inspector,4,true
+5,Sub-Inspector,5,true
+6,Constable,6,true

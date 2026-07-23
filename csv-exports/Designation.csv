@@ -1,0 +1,8 @@
+DesignationID,DesignationName,SortOrder,Active
+10,Director General of Police,1,true
+11,Superintendent of Police,2,true
+12,Deputy Superintendent of Police,3,true
+13,Circle Inspector,4,true
+14,Station House Officer (SHO),5,true
+15,Investigating Officer (IO),6,true
+16,Constable Investigator,7,true

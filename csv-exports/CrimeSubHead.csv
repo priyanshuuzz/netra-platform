@@ -1,0 +1,16 @@
+CrimeSubHeadID,CrimeHeadID,CrimeHeadName,SeqID
+201,10,Cyber Extortion / Ransomware,1
+202,10,Online Fraud / Phishing,2
+203,11,Murder,1
+204,11,Attempt to Murder,2
+205,11,Grievous Hurt,3
+206,12,Robbery / Dacoity,1
+207,12,Theft / Burglary,2
+208,12,Cheating / Forgery,3
+209,13,NDPS Contraband Trafficking,1
+210,14,Riot / Assault on Public Servant,1
+211,15,Unnatural Death (CrPC 174),1
+212,16,Rape / Sexual Assault,1
+213,16,POCSO Offences,2
+214,17,Illegal Arms Possession,1
+215,18,Wildlife / Poaching,1

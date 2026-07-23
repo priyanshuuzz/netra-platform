@@ -1,0 +1,5 @@
+UnitTypeID,UnitTypeName,CityDistState,Hierarchy,Active
+1,Police Station,District,3,true
+2,Circle Office,District,2,true
+3,District Headquarters,State,1,true
+4,Special Unit,State,2,true

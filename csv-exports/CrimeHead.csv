@@ -1,0 +1,10 @@
+CrimeHeadID,CrimeGroupName,Active
+10,Cyber Crimes,true
+11,Crimes Against Body,true
+12,Crimes Against Property,true
+13,Narcotic Offences,true
+14,Public Disorder / Assault,true
+15,Unnatural Death,true
+16,Crimes Against Women,true
+17,Arms & Explosives,true
+18,Wildlife / Forest Crimes,true

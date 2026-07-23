@@ -1,0 +1,27 @@
+ActCode,SectionCode,SectionDescription,Active
+IPC,302,Punishment for murder,true
+IPC,307,Attempt to murder,true
+IPC,376,Punishment for rape,true
+IPC,395,Punishment for dacoity,true
+IPC,397,Robbery or dacoity with attempt to cause death or hurt,true
+IPC,420,Cheating and dishonestly inducing delivery of property,true
+IPC,468,Forgery for purpose of cheating,true
+IPC,353,Assault on public servant to deter from duty,true
+IPC,384,Punishment for extortion,true
+IPC,379,Punishment for theft,true
+IPC,411,Dishonestly receiving stolen property,true
+IPC,120B,Punishment for criminal conspiracy,true
+BNS,103,Punishment for murder (BNS equivalent of IPC 302),true
+BNS,61_2,Criminal conspiracy (BNS equivalent of IPC 120B),true
+BNS,318,Cheating (BNS equivalent of IPC 420),true
+NDPS,20_b,Contravention re cannabis plant and cannabis,true
+NDPS,21,Punishment for contravention re manufactured drugs,true
+NDPS,29,Abetment and criminal conspiracy,true
+IT_ACT,66_D,Cheating by personation using computer resource,true
+IT_ACT,66_F,Punishment for cyber terrorism,true
+IT_ACT,66_C,Identity theft,true
+CRPC,174,Police inquiry into unnatural death,true
+POCSO,4,Punishment for penetrative sexual assault on child,true
+POCSO,8,Punishment for sexual assault on child,true
+ARMS,25_1B,Acquisition / possession of prohibited arms,true
+WILD_LIFE,51,Penalties for poaching and forest offences,true
